@@ -6,4 +6,6 @@ const createRouter = Router();
 
 createRouter.post("/create", auth, createTodo);
 
-module.exports = createRouter;
+module.exports = {
+  createRouter: createRouter,
+};
